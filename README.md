@@ -1,0 +1,1 @@
+Crie um jogo de ação e sobrevivência onde o jogador enfrenta ondas de zumbis usando armas de fogo. Começa com pistola básica, ganha pontos ao eliminar inimigos e pode melhorar armas e vida. Zumbis ficam mais rápidos e fortes com o tempo. Cenário urbano sombrio, controles simples e jogável no PC ou celular.
